@@ -1,0 +1,29 @@
+{
+  "name": "zylos-verified-search",
+  "version": "0.1.0",
+  "description": "Multi-source fact verification engine for AI agents",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "homepage": "https://github.com/zylos-ai/zylos-verified-search#readme",
+  "bugs": {
+    "url": "https://github.com/zylos-ai/zylos-verified-search/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zylos-ai/zylos-verified-search.git"
+  },
+  "keywords": [
+    "zylos",
+    "verified-search",
+    "agent",
+    "fact-checking",
+    "cross-validation"
+  ],
+  "author": "Zylos AI",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
