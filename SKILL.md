@@ -2,15 +2,12 @@
 name: verified-search
 version: 0.1.0
 description: >-
-  Multi-source verified information search with cross-validation, confidence
-  annotation, and actionable next-step guidance. Use when the user asks a
-  factual query that needs accurate, verified answers — company info, contact
-  details, industry research, supplier/vendor lookup, business intelligence,
-  or any query where wrong information has real consequences. Triggers on:
-  "查一下", "帮我查", "verified search", "信息查询", "找一下这个公司",
-  "供应商", "联系方式", or when the user's question requires fact-checking
-  rather than opinion or generation. Also use proactively when a standard
-  web search returns contradictory results that need resolution.
+  Multi-source verified search with cross-validation and confidence annotation.
+  Use when a factual question needs a verified answer or fact-checking (e.g.
+  finding a claim's source), especially where wrong information has real
+  consequences (company info, contact details, supplier lookup; "查一下",
+  "帮我查", "找一下这个公司"), or proactively when web search results
+  contradict. Not for opinion or generation.
 type: capability
 
 lifecycle:
@@ -39,6 +36,17 @@ dependencies:
 
 Multi-source search with cross-validation. Returns confidence-annotated
 results + actionable next steps instead of a single unverified answer.
+
+## When to use
+
+- The user asks a factual query that needs accurate, verified answers — company
+  info, contact details, industry research, supplier/vendor lookup, business
+  intelligence, or any query where wrong information has real consequences.
+- Trigger phrases: "查一下", "帮我查", "verified search", "信息查询", "找一下这个公司",
+  "供应商", "联系方式", or any question that requires fact-checking rather than
+  opinion or generation.
+- Proactively, when a standard web search returns contradictory results that
+  need resolution.
 
 ## Workflow
 
