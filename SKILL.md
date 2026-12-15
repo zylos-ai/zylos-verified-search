@@ -3,10 +3,11 @@ name: verified-search
 version: 0.1.0
 description: >-
   Multi-source verified search with cross-validation and confidence annotation.
-  Use when the user needs an accurate, verified answer to a factual query where
-  wrong information has real consequences (company info, contact details,
-  supplier lookup; "查一下", "帮我查", "找一下这个公司"), or proactively when a
-  web search returns contradictory results. Not for opinion or generation.
+  Use when a factual question needs a verified answer or fact-checking (e.g.
+  finding a claim's source), especially where wrong information has real
+  consequences (company info, contact details, supplier lookup; "查一下",
+  "帮我查", "找一下这个公司"), or proactively when web search results
+  contradict. Not for opinion or generation.
 type: capability
 
 lifecycle:
